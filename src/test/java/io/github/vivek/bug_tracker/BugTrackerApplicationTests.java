@@ -8,9 +8,9 @@ import org.springframework.boot.test.context.SpringBootTest;
 @Slf4j
 class BugTrackerApplicationTests {
 
-	@Test
-	void contextLoads() {
-		log.info("Context loaded successfully");
-	}
+    @Test
+    void contextLoads() {
+        log.info("Context loaded successfully");
+    }
 
 }
