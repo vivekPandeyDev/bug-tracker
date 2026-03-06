@@ -1,6 +1,7 @@
 package io.github.vivek.bug_tracker.utility;
 
-import tools.jackson.databind.ObjectMapper;
+
+import com.fasterxml.jackson.databind.ObjectMapper;
 
 public final class JsonUtils {
 
