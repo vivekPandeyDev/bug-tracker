@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: bug-tracker
+  kafka:
+    properties:
+      # ---- AdminClient timeouts ----
+      request.timeout.ms: 3000
+      default.api.timeout.ms: 3000
+      metadata.fetch.timeout.ms: 3000
+  data:
+    redis:
+      timeout: 1s
+      connect-timeout: 1s
+  datasource:
+    hikari:
+      connection-timeout: 30000
+      idle-timeout: 30000
+      max-lifetime: 1800000
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  profiles:
+    active:
+      - dev
