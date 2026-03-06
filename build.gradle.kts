@@ -25,6 +25,7 @@ repositories {
 }
 
 val redissonVersion = project.property("redissonVersion") as String
+val mapperVersion = project.property("modelMapperVersion") as String
 
 dependencies {
 	implementation("org.springframework.boot:spring-boot-starter-actuator")
@@ -34,6 +35,7 @@ dependencies {
 	implementation("org.springframework.boot:spring-boot-starter-web")
 	implementation("org.springframework.kafka:spring-kafka")
 	implementation("org.redisson:redisson-spring-boot-starter:$redissonVersion")
+	implementation("org.modelmapper:modelmapper:$mapperVersion")
 	compileOnly("org.projectlombok:lombok")
 	developmentOnly("org.springframework.boot:spring-boot-devtools")
 	runtimeOnly("org.postgresql:postgresql")
